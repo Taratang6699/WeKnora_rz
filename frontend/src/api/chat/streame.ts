@@ -32,7 +32,7 @@ import {
   runStreamWithAuthRetry,
 } from '@/utils/authRefresh';
 
-/** The WeKnora page the user has open; agent-chat only. */
+/** The 融智 page the user has open; agent-chat only. */
 export interface PageContextPayload {
   page?: string
   section?: string

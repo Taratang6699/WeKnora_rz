@@ -1194,7 +1194,7 @@ const openWeKnoraEntity = async (el: HTMLElement) => {
     }
   } catch (error) {
     win?.close();
-    console.error('Failed to open WeKnora entity link:', error);
+    console.error('Failed to open 融智 entity link:', error);
     MessagePlugin.warning(t('agentStream.citation.loadFailed'));
   }
 };

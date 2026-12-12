@@ -40,7 +40,7 @@
 
 ## 개요
 
-[**WeKnora**](https://weknora.weixin.qq.com)는 엔터프라이즈 문서 이해, 시맨틱 검색, 추론을 위한 오픈소스 LLM 기반 지식 프레임워크입니다. 팀에 흩어진 문서를 한데 모아 검색하고 추론에 활용할 수 있게 하며, 자료가 바뀌면 함께 갱신합니다.
+[**融智**](https://weknora.weixin.qq.com)는 엔터프라이즈 문서 이해, 시맨틱 검색, 추론을 위한 오픈소스 LLM 기반 지식 프레임워크입니다. 팀에 흩어진 문서를 한데 모아 검색하고 추론에 활용할 수 있게 하며, 자료가 바뀌면 함께 갱신합니다.
 
 https://github.com/user-attachments/assets/de0e490a-e738-405e-bb3a-64b63edd7278
 
@@ -89,7 +89,7 @@ https://github.com/user-attachments/assets/de0e490a-e738-405e-bb3a-64b63edd7278
       <img src="./website-docs/homepage/public/docs/_home/brands/tencent-cloud.ico" width="28" height="28" alt=""><br/>
       <sub>클라우드</sub><br/>
       <b>Tencent Cloud Lighthouse</b><br/>
-      애플리케이션 템플릿으로 WeKnora를 배포하고 자신의 클라우드 서버에서 운영합니다.<br/><br/>
+      애플리케이션 템플릿으로 融智를 배포하고 자신의 클라우드 서버에서 운영합니다.<br/><br/>
       <a href="https://mc.tencent.com/s69nKCVz">Tencent Cloud에 배포 →</a>
     </td>
     <td width="33%" valign="top">
@@ -168,8 +168,8 @@ docker compose up -d    # 새 이미지로 컨테이너 재생성
 모든 배포 형태, 하드웨어 요구 사항, 배포 토폴로지는 [설치 가이드](https://weknora.weixin.qq.com/docs/01-getting-started/02-installation)를 참고하세요.
 
 > [!WARNING]
-> WeKnora는 로그인 인증을 제공하지만, 운영 환경 배포 시 아래 사항을 강력히 권장합니다.
-> - WeKnora 서비스를 공용 인터넷이 아닌 내부 / 사설 네트워크 환경에 배포
+> 融智는 로그인 인증을 제공하지만, 운영 환경 배포 시 아래 사항을 강력히 권장합니다.
+> - 融智 서비스를 공용 인터넷이 아닌 내부 / 사설 네트워크 환경에 배포
 > - 정보 유출 방지를 위해 서비스를 공용 네트워크에 직접 노출하지 않기
 > - 배포 환경에 적절한 방화벽 규칙 및 접근 제어 구성
 > - 보안 패치와 개선 사항 적용을 위해 최신 버전으로 정기 업데이트
@@ -187,7 +187,7 @@ docker compose up -d    # 새 이미지로 컨테이너 재생성
 
 ### v0.9.0 <sub>· 2026-10-29 · [릴리스 노트](https://weknora.weixin.qq.com/docs/07-releases/v0.9.0)</sub>
 
-- **[WeKnora 도우미](https://weknora.weixin.qq.com/docs/07-releases/v0.9.0#assistant)**: WeKnora의 버전 업데이트, 기능과 설정에 관한 질문에 답하고, 현재 페이지를 바탕으로 사용자 본인의 권한으로 에이전트 생성, 작업 예약, 지식과 설정 관리를 수행합니다.
+- **[融智 도우미](https://weknora.weixin.qq.com/docs/07-releases/v0.9.0#assistant)**: 融智의 버전 업데이트, 기능과 설정에 관한 질문에 답하고, 현재 페이지를 바탕으로 사용자 본인의 권한으로 에이전트 생성, 작업 예약, 지식과 설정 관리를 수행합니다.
 - **[멀티 에이전트 협업](https://weknora.weixin.qq.com/docs/07-releases/v0.9.0#collaboration)**: 작업을 나누어 진행 상황을 확인하고 결과를 모읍니다.
 - **[자동화](https://weknora.weixin.qq.com/docs/07-releases/v0.9.0#automations)**: 일회성 및 정기 실행, 실행 기록, 결과와 승인 알림.
 - **[실행 권한과 승인](https://weknora.weixin.qq.com/docs/07-releases/v0.9.0#permissions)**: 읽기 전용, 변경 전 확인, 자동 실행과 범위가 제한된 권한 부여.
@@ -244,7 +244,7 @@ docker compose up -d    # 새 이미지로 컨테이너 재생성
 - **v0.5.2** — Wiki 인제스트가 만 건 규모 KB 지원(작업 큐 + DLQ); MCP 휴먼인더루프 도구 승인; Anthropic / Apache Doris / Tencent VectorDB / Kingsoft Cloud KS3 / SearXNG 백엔드; 적응형 3단계 청킹 + 라이브 미리보기; 글로벌 ⌘K 명령 팔레트; Yuque 커넥터 + WeChat 미니프로그램; `weknora` CLI 프리뷰.
 - **v0.5.1** — 지식베이스 일괄 관리; 테넌트 전체 IM 채널 개요; 세션 검색 + 사용자 단위 핀; 모델 / 웹 검색 / MCP 통일 카드 설정; Agent별 LLM 타임아웃; 데스크탑 테넌트 전환.
 - **v0.5.0** — Wiki 모드 GA — Agent가 원본 문서에서 구조화·상호 연결된 Markdown Wiki 페이지와 지식 그래프 자동 생성, Wiki 브라우저 및 시각화 그래프를 UI에 탑재.
-- **v0.4.0** — WeKnora Cloud(호스팅 LLM + 파싱); Chrome 확장 프로그램; ClawHub Skill; WeChat IM; 첨부 처리; Azure OpenAI / Alibaba OSS; Notion 커넥터; Baidu + Ollama 웹 검색; VectorStore 관리.
+- **v0.4.0** — 融智 Cloud(호스팅 LLM + 파싱); Chrome 확장 프로그램; ClawHub Skill; WeChat IM; 첨부 처리; Azure OpenAI / Alibaba OSS; Notion 커넥터; Baidu + Ollama 웹 검색; VectorStore 관리.
 - **v0.3.6** — ASR(음성); Feishu 데이터 소스 자동 동기화; OIDC; IM 인용 회신 + 스레드 기반 세션; 문서 자동 요약; Tavily 검색; 병렬 도구 호출; Agent @멘션 범위 제한.
 - **v0.3.5** — Telegram / DingTalk / Mattermost IM; IM 슬래시 커맨드 + QA 큐; 추천 질문; VLM에 의한 MCP 도구 이미지 자동 설명; Novita AI; 채널 추적.
 - **v0.3.4** — 기업 WeChat / Feishu / Slack IM; 멀티모달 이미지; NVIDIA 모델 API; Weaviate; AWS S3; AES-256-GCM API 키 암호화; 내장 MCP 서비스; 하이브리드 검색 최적화; `final_answer` 도구.
@@ -330,7 +330,7 @@ docker compose up -d    # 새 이미지로 컨테이너 재생성
 <a href="./docs/images/readme/architecture-ko-light.svg">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/images/readme/architecture-ko-dark.svg">
-  <img src="./docs/images/readme/architecture-ko-light.svg" alt="WeKnora 아키텍처: 클라이언트와 채널이 WeKnora 앱에 연결되고, RAG Q&A·Agent 추론·자동 Wiki가 같은 지식 처리 파이프라인을 공유. 앱은 런타임 서비스를 호출하고 PostgreSQL·Redis와 선택적 스토리지에 데이터를 저장" width="100%">
+  <img src="./docs/images/readme/architecture-ko-light.svg" alt="融智 아키텍처: 클라이언트와 채널이 融智 앱에 연결되고, RAG Q&A·Agent 추론·자동 Wiki가 같은 지식 처리 파이프라인을 공유. 앱은 런타임 서비스를 호출하고 PostgreSQL·Redis와 선택적 스토리지에 데이터를 저장" width="100%">
 </picture>
 </a>
 
@@ -371,11 +371,11 @@ docker compose up -d    # 새 이미지로 컨테이너 재생성
 | <img src="./website-docs/homepage/public/docs/_home/brands/browserskill.png" width="22" height="22" alt=""> | [**로컬 브라우저(BrowserSkill)**](https://weknora.weixin.qq.com/docs/05-clients/09-local-browser) | 에이전트가 사용자 자신의 Chrome / Edge를 조작 |
 | <img src="./website-docs/homepage/public/docs/_home/brands/chrome.svg" width="22" height="22" alt=""> | [**Chrome 확장 프로그램**](https://chromewebstore.google.com/detail/jpemjbopikggjlmikmclgbmkhhopjdgd) | 텍스트, 이미지 또는 전체 페이지를 선택해 원클릭으로 지식 항목으로 저장. 복사/붙여넣기나 파일 업로드 불필요 |
 | <img src="./docs/images/readme/icons/phone.svg" width="22" height="22" alt=""> | [**WeChat 미니 프로그램**](./miniprogram/README.md) | 경량 모바일 클라이언트. API 설정, 지식베이스 선택, URL 임포트, WeChat에서 지식 Q&A |
-| <img src="./docs/images/readme/icons/skills.svg" width="22" height="22" alt=""> | [**ClawHub Skill**](https://clawhub.ai/lyingbug/weknora) | ClawHub에 게시된 WeKnora 스킬. REST API로 문서 임포트, 하이브리드 검색, 지식 관리 |
-| <img src="./website-docs/homepage/public/docs/_home/brands/deepseek-color.svg" width="22" height="22" alt=""> | [**DeepSeek Harness 플러그인**](https://www.npmjs.com/package/@wxg-prc-cpg/dsh-weknora) | `dsh` 에이전트에서 지식베이스 목록 조회, 검색, 문서 읽기 및 WeKnora 채팅 세션을 통한 질문 지원 |
+| <img src="./docs/images/readme/icons/skills.svg" width="22" height="22" alt=""> | [**ClawHub Skill**](https://clawhub.ai/lyingbug/weknora) | ClawHub에 게시된 融智 스킬. REST API로 문서 임포트, 하이브리드 검색, 지식 관리 |
+| <img src="./website-docs/homepage/public/docs/_home/brands/deepseek-color.svg" width="22" height="22" alt=""> | [**DeepSeek Harness 플러그인**](https://www.npmjs.com/package/@wxg-prc-cpg/dsh-weknora) | `dsh` 에이전트에서 지식베이스 목록 조회, 검색, 문서 읽기 및 融智 채팅 세션을 통한 질문 지원 |
 | <img src="./docs/images/readme/icons/code.svg" width="22" height="22" alt=""> | [**웹사이트 임베드 Widget**](https://weknora.weixin.qq.com/docs/03-features/13-embed-channel) | 에이전트를 외부 사이트에 게시 |
 | <img src="./docs/images/readme/icons/braces.svg" width="22" height="22" alt=""> | [**Go SDK**](https://weknora.weixin.qq.com/docs/05-clients/03-go-sdk) | 지식베이스·문서·세션 등의 CRUD와 SSE 스트리밍 Q&A |
-| <img src="./website-docs/homepage/public/docs/_home/brands/wechat-dialog.png" width="22" height="22" alt=""> | [**WeChat 대화 오픈 플랫폼**](https://chatbot.weixin.qq.com) | WeKnora 기반 호스팅 Q&A. 지식을 업로드하면 코드 없이 WeChat에 Q&A 서비스 게시 |
+| <img src="./website-docs/homepage/public/docs/_home/brands/wechat-dialog.png" width="22" height="22" alt=""> | [**WeChat 대화 오픈 플랫폼**](https://chatbot.weixin.qq.com) | 融智 기반 호스팅 Q&A. 지식을 업로드하면 코드 없이 WeChat에 Q&A 서비스 게시 |
 
 ### 명령줄 도구
 

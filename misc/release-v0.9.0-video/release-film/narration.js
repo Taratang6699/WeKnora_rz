@@ -3,7 +3,7 @@ export const captions = [
   [
     0.495,
     2.77,
-    "Meet WeKnora, v0.9.0."
+    "Meet 融智, v0.9.0."
   ],
   [
     2.77,

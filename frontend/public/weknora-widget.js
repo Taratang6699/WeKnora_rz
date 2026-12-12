@@ -74,7 +74,7 @@
     var handlers = listeners[event];
     if (!handlers) return;
     handlers.slice().forEach(function (fn) {
-      try { fn(payload); } catch (e) { console.error('[WeKnora]', e); }
+      try { fn(payload); } catch (e) { console.error('[融智]', e); }
     });
   }
 
@@ -88,7 +88,7 @@
     // fetches a fresh token here and refreshes it before expiry.
     var tokenEndpoint = opts.tokenEndpoint || opts.token_endpoint || '';
     if (!channelId || (!staticToken && !tokenEndpoint)) {
-      console.warn('[WeKnora] channel and (token or tokenEndpoint) are required');
+      console.warn('[融智] channel and (token or tokenEndpoint) are required');
       return null;
     }
 
@@ -168,7 +168,7 @@
           return tok;
         })
         .catch(function (e) {
-          if (epoch === tokenEpoch) console.error('[WeKnora] failed to load token', e);
+          if (epoch === tokenEpoch) console.error('[融智] failed to load token', e);
           throw e;
         })
         .then(
@@ -475,7 +475,7 @@
     function setContext(ctx) {
       if (destroyed) return;
       if (!ctx || typeof ctx !== 'object') {
-        console.warn('[WeKnora] setContext expects an object');
+        console.warn('[融智] setContext expects an object');
         return;
       }
       dispatchOrQueue('set_context', ctx);
@@ -485,7 +485,7 @@
       if (destroyed) return;
       var text = String(query || '').trim();
       if (!text) {
-        console.warn('[WeKnora] openWithQuery requires a non-empty query');
+        console.warn('[融智] openWithQuery requires a non-empty query');
         return;
       }
       setOpen(true);
@@ -496,7 +496,7 @@
       if (destroyed) return;
       var loc = String(locale || '').trim();
       if (!loc) {
-        console.warn('[WeKnora] setLocale requires a locale string');
+        console.warn('[融智] setLocale requires a locale string');
         return;
       }
       dispatchOrQueue('set_locale', { locale: loc });

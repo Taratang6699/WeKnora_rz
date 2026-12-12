@@ -103,7 +103,7 @@ def compare(vendor, upstream, ours):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--api", help="path to a downloaded models.dev api.json")
-    parser.add_argument("--vendor", help="limit to one WeKnora vendor id")
+    parser.add_argument("--vendor", help="limit to one 融智 vendor id")
     parser.add_argument(
         "--exit-code", action="store_true",
         help="exit 1 when there are findings (for a scheduled job); default always exits 0",

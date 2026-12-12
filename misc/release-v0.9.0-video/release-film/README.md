@@ -1,4 +1,4 @@
-# WeKnora v0.9.0 — release film
+# 融智 v0.9.0 — release film
 
 165 seconds · 1920 × 1080 · 60 fps · H.264 / AAC · English narration + embedded subtitles · no music.
 Approved by the user on 2026-10-28. The published-release step remains separate.

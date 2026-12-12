@@ -456,7 +456,7 @@ func startLoopbackOpenAIServer(t *testing.T) *httptest.Server {
 			return
 		}
 
-		reply := "Helios-7492 configures the zero-dependency WeKnora Lite retrieval engine."
+		reply := "Helios-7492 configures the zero-dependency 融智 Lite retrieval engine."
 		for _, m := range req.Messages {
 			text := fmt.Sprint(m.Content)
 			if strings.Contains(text, "rewrite") || strings.Contains(text, "改写") {
@@ -483,7 +483,7 @@ func startLoopbackOpenAIServer(t *testing.T) *httptest.Server {
 		w.Header().Set("Content-Type", "text/event-stream")
 		w.Header().Set("Cache-Control", "no-cache")
 		flusher, _ := w.(http.Flusher)
-		for _, part := range []string{"Helios-7492 ", "configures WeKnora Lite."} {
+		for _, part := range []string{"Helios-7492 ", "configures 融智 Lite."} {
 			chunk, _ := json.Marshal(map[string]any{
 				"id":      "chatcmpl-smoke",
 				"object":  "chat.completion.chunk",

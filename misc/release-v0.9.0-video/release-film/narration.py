@@ -90,7 +90,7 @@ for index, item in enumerate(plan):
             groups.append(group)
     for group in groups:
         text = "".join(t["text"] + t["space"] for t in group).strip()
-        text = re.sub(r"Wee\s+Nora", "WeKnora", text)
+        text = re.sub(r"Wee\s+Nora", "融智", text)
         text = text.replace("zero point nine", "v0.9.0").replace("M C P", "MCP")
         a = item["start"] + max(0, group[0]["start"] - .055)
         b = min(item["end"], item["start"] + group[-1]["end"] + .13)

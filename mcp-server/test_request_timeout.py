@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for timeouts on the non-chat WeKnora API requests.
+"""Tests for timeouts on the non-chat 融智 API requests.
 
 ``WeKnoraClient._request`` and the file-upload ``requests.post`` used to
 pass no ``timeout`` at all, so a hung backend blocked the calling MCP

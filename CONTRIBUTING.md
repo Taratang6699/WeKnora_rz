@@ -1,12 +1,12 @@
-# Contributing to WeKnora / 参与 WeKnora 贡献
+# Contributing to 融智 / 参与 融智 贡献
 
 [简体中文](#参与-weknora-贡献) | [English](#contributing-to-weknora)
 
 ---
 
-## 参与 WeKnora 贡献
+## 参与 融智 贡献
 
-感谢你对 **WeKnora** 的关注与贡献！为了保障社区维护效率与代码质量、让真正解决用户痛点的改动得到及时 Review，请所有贡献者在提交 Pull Request（PR）前仔细阅读并遵守以下规约。
+感谢你对 **融智** 的关注与贡献！为了保障社区维护效率与代码质量、让真正解决用户痛点的改动得到及时 Review，请所有贡献者在提交 Pull Request（PR）前仔细阅读并遵守以下规约。
 
 ### 1. PR 提交数量与频率限制
 
@@ -79,9 +79,9 @@
 
 ---
 
-## Contributing to WeKnora
+## Contributing to 融智
 
-Thank you for your interest in contributing to **WeKnora**! To keep reviews responsive and maintain high engineering quality for real users, please read and follow these guidelines before opening a Pull Request (PR).
+Thank you for your interest in contributing to **融智**! To keep reviews responsive and maintain high engineering quality for real users, please read and follow these guidelines before opening a Pull Request (PR).
 
 ### 1. PR Submission Limits
 

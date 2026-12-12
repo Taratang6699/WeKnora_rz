@@ -1,6 +1,6 @@
-# WeKnora MCP Server 使用示例
+# 融智 MCP Server 使用示例
 
-本文档提供了 WeKnora MCP Server 的详细使用示例。
+本文档提供了 融智 MCP Server 的详细使用示例。
 
 ## 基本使用
 
@@ -437,5 +437,5 @@ python main.py --verbose
 如果遇到问题：
 1. 运行 `python main.py --check-only` 检查环境
 2. 使用 `python main.py --verbose` 查看详细日志
-3. 检查 WeKnora 服务是否正常运行
+3. 检查 融智 服务是否正常运行
 4. 验证网络连接和防火墙设置

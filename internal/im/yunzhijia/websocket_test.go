@@ -18,12 +18,12 @@ import (
 const testBusinessMessage = `{
   "type": 2,
   "robotId": "bot-1",
-  "robotName": "WeKnora",
+  "robotName": "融智",
   "operatorOpenid": "user-1",
   "operatorName": "User",
   "time": 1719648000000,
   "msgId": "msg-1",
-  "content": "@WeKnora hello",
+  "content": "@融智 hello",
   "groupType": 1
 }`
 

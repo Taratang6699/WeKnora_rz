@@ -198,7 +198,7 @@ def hero(lang, theme):
     desc_y = l2 + 72
     rule_y = desc_y + 42 * (len(c["desc"]) - 1) + 56
     H = rule_y + 104
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="WeKnora">',
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="融智">',
          f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="20" fill="{t["panel"]}" stroke="{t["rule"]}" stroke-width="2"/>',
          f'<image href="{wordmark(theme)}" x="72" y="60" width="226" height="52"/>']
     # eyebrow + headline + description
@@ -303,7 +303,7 @@ ICONS.update({
 
 ARCH = {
     "cn": dict(
-        heads=["客户端与渠道", "WeKnora 主服务", "运行时服务", "存储"],
+        heads=["客户端与渠道", "融智 主服务", "运行时服务", "存储"],
         access=[("monitor", "Web UI", "Vue 3 · HTTP / SSE"), ("terminal", "API · CLI · SDK", "API Key 按能力授权"),
                 ("channels", "IM 频道", "企业微信 · 飞书 · Slack 等"), ("code", "网站嵌入", "Widget · 域名白名单"),
                 ("plug", "MCP 客户端", "Streamable HTTP"), ("browser", "本机浏览器", "BrowserSkill · WebSocket")],
@@ -324,7 +324,7 @@ ARCH = {
                 ("Neo4j", "知识图谱（可选）"), ("Langfuse", "链路追踪（可选）")],
     ),
     "en": dict(
-        heads=["Clients and channels", "WeKnora app", "Runtime services", "Storage"],
+        heads=["Clients and channels", "融智 app", "Runtime services", "Storage"],
         access=[("monitor", "Web UI", "Vue 3 · HTTP / SSE"), ("terminal", "API · CLI · SDK", "Scoped API keys"),
                 ("channels", "IM channels", "WeCom · Feishu · Slack …"), ("code", "Website embed", "Widget · domain allowlist"),
                 ("plug", "MCP clients", "Streamable HTTP"), ("browser", "Local browser", "BrowserSkill · WebSocket")],
@@ -345,7 +345,7 @@ ARCH = {
                 ("Neo4j", "Knowledge graph (optional)"), ("Langfuse", "Tracing (optional)")],
     ),
     "ja": dict(
-        heads=["クライアントとチャネル", "WeKnora アプリ", "ランタイムサービス", "ストレージ"],
+        heads=["クライアントとチャネル", "融智 アプリ", "ランタイムサービス", "ストレージ"],
         access=[("monitor", "Web UI", "Vue 3 · HTTP / SSE"), ("terminal", "API · CLI · SDK", "スコープ付き API キー"),
                 ("channels", "IM チャネル", "Feishu · Slack など"), ("code", "ウェブ埋め込み", "Widget · ドメイン許可"),
                 ("plug", "MCP クライアント", "Streamable HTTP"), ("browser", "ローカルブラウザ", "BrowserSkill · WebSocket")],
@@ -366,7 +366,7 @@ ARCH = {
                 ("Neo4j", "ナレッジグラフ（任意）"), ("Langfuse", "トレーシング（任意）")],
     ),
     "ko": dict(
-        heads=["클라이언트와 채널", "WeKnora 앱", "런타임 서비스", "스토리지"],
+        heads=["클라이언트와 채널", "融智 앱", "런타임 서비스", "스토리지"],
         access=[("monitor", "Web UI", "Vue 3 · HTTP / SSE"), ("terminal", "API · CLI · SDK", "범위 지정 API 키"),
                 ("channels", "IM 채널", "Feishu · Slack 등"), ("code", "웹사이트 임베드", "Widget · 도메인 허용"),
                 ("plug", "MCP 클라이언트", "Streamable HTTP"), ("browser", "로컬 브라우저", "BrowserSkill · WebSocket")],
@@ -571,7 +571,7 @@ def architecture(lang, theme):
     o.append(arrowhead(x0, gy + 17, "down"))
 
     H = gy + gh + 40
-    head = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="WeKnora architecture">'
+    head = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="融智 architecture">'
             f'<rect width="{W}" height="{H}" fill="none"/>')
     return head + "\n" + "\n".join(o) + "\n</svg>"
 

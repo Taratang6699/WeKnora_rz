@@ -42,7 +42,7 @@ func TestConvertEventKeepsGroupMessageThatMentionsBot(t *testing.T) {
 				Mentions: []*larkim.MentionEvent{{
 					Key:           stringPtr("@_user_1"),
 					MentionedType: stringPtr("bot"),
-					Name:          stringPtr("WeKnora"),
+					Name:          stringPtr("融智"),
 					Id:            &larkim.UserId{OpenId: stringPtr("ou_bot")},
 				}},
 			},
@@ -117,7 +117,7 @@ func TestConvertEventResolvesMentions(t *testing.T) {
 			mentions: []*larkim.MentionEvent{
 				{Key: stringPtr("@_user_1"), Name: stringPtr("王五"), Id: &larkim.UserId{OpenId: stringPtr("ou_person")}},
 				{
-					Key: stringPtr("@_user_2"), Name: stringPtr("WeKnora"), MentionedType: stringPtr("bot"),
+					Key: stringPtr("@_user_2"), Name: stringPtr("融智"), MentionedType: stringPtr("bot"),
 					Id: &larkim.UserId{OpenId: stringPtr("ou_bot")},
 				},
 			},
@@ -131,7 +131,7 @@ func TestConvertEventResolvesMentions(t *testing.T) {
 			mentions: []*larkim.MentionEvent{
 				{Key: stringPtr("@_user_1"), Name: stringPtr("王五"), Id: &larkim.UserId{OpenId: stringPtr("ou_person")}},
 				{
-					Key: stringPtr("@_user_2"), Name: stringPtr("WeKnora"), MentionedType: stringPtr("bot"),
+					Key: stringPtr("@_user_2"), Name: stringPtr("融智"), MentionedType: stringPtr("bot"),
 					Id: &larkim.UserId{OpenId: stringPtr("ou_bot")},
 				},
 			},

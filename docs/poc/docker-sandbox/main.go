@@ -353,7 +353,7 @@ func main() {
 
 	insp2, err := cli.ContainerInspect(ctx, id, client.ContainerInspectOptions{})
 	step("Idle TTL: daemon has none, only timestamps (GAP)", err,
-		fmt.Sprintf("startedAt=%s -> WeKnora must sweep", insp2.Container.State.StartedAt))
+		fmt.Sprintf("startedAt=%s -> 融智 must sweep", insp2.Container.State.StartedAt))
 
 	checkCLIOrphan(ctx)
 
