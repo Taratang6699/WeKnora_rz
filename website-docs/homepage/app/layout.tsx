@@ -4,7 +4,7 @@ import { themeInitializationScript } from "./theme";
 
 export const metadata: Metadata = {
   title: "融智 — 帮你找到答案，并将知识付诸实践",
-  description: "腾讯开源知识框架 融智，集 RAG 问答、Agent 推理与自动 Wiki 于一体。v0.8.3 新增画廊、多模态 Embedding、原文引用定位、附件按需读取和平台用户管理；支持私有化部署。",
+  description: "融智知识管理框架，集 RAG 问答、Agent 推理与自动 Wiki 于一体。支持知识管理与私有化部署。",
   // Reuse the documentation favicon so the homepage adds nothing at the site root.
   icons: { icon: "/docs/favicon.ico" },
 };

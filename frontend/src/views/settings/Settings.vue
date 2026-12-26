@@ -21,7 +21,7 @@
               <line x1="2.94" y1="12.5" x2="15.06" y2="12.5" stroke="currentColor" stroke-width="1.2"
                 stroke-linecap="round" />
             </svg>
-            <!-- WeKnora Cloud 使用自定义 W 图标 -->
+            <!-- 融智 Cloud 使用自定义图标 -->
             <svg v-else-if="item.key === 'weknoracloud'" width="17" height="17" viewBox="0 0 18 18"
               fill="none" xmlns="http://www.w3.org/2000/svg" class="nav-icon">
               <rect x="1.5" y="1.5" width="15" height="15" rx="3.5" stroke="currentColor" stroke-width="1.2"
@@ -86,7 +86,7 @@
           <OllamaSettings />
         </div>
 
-        <!-- WeKnora Cloud -->
+        <!-- 融智 Cloud -->
         <div v-if="currentSection === 'weknoracloud'" class="section">
           <WeKnoraCloudSettings />
         </div>
@@ -94,6 +94,9 @@
         <!-- 模型配置 -->
         <div v-if="currentSection === 'models'" class="section">
           <ModelSettings />
+        </div>
+        <div v-if="currentSection === 'model-governance' || currentSection === 'system-model-usage'" class="section">
+          <ModelGovernance :platform="currentSection === 'system-model-usage'" />
         </div>
 
         <!-- 网络搜索配置 -->
@@ -225,6 +228,7 @@ import TenantInfo from './TenantInfo.vue'
 import UserProfile from './UserProfile.vue'
 import GeneralSettings from './GeneralSettings.vue'
 import ModelSettings from './ModelSettings.vue'
+import ModelGovernance from './ModelGovernance.vue'
 import ModelCatalog from '../system/ModelCatalog.vue'
 import OllamaSettings from './OllamaSettings.vue'
 import WebSearchSettings from './WebSearchSettings.vue'
@@ -375,6 +379,8 @@ const navItems = computed(() => {
     { key: 'general', icon: 'setting', label: t('general.title') },
     { key: 'ollama', icon: 'server', label: 'Ollama' },
     { key: 'weknoracloud', icon: '', label: '融智 Cloud' },
+    { key: 'model-governance', icon: 'chart-bar', label: t('modelGovernance.title') },
+    { key: 'system-model-usage', icon: 'chart-bar', label: t('modelGovernance.platform') },
     { key: 'models', icon: 'control-platform', label: t('settings.modelManagement') },
     { key: 'websearch', icon: 'search', label: t('settings.webSearchConfig') },
     { key: 'chathistory', icon: 'chat', label: t('chatHistorySettings.title') },
@@ -429,7 +435,7 @@ const navGroups = computed<NavGroup[]>(() => {
     {
       key: 'models_runtime',
       label: t('settings.navGroups.modelsRuntime'),
-      items: pickItems(['models', 'ollama', 'weknoracloud']),
+      items: pickItems(['models', 'model-governance', 'ollama', 'weknoracloud']),
     },
     {
       key: 'integrations',
@@ -450,7 +456,7 @@ const navGroups = computed<NavGroup[]>(() => {
     {
       key: 'system_administration',
       label: t('settings.navGroups.systemAdministration'),
-      items: pickItems(['system-global', 'model-catalog', 'runtime-queues', 'platform-api-keys', 'system-audit-log']),
+      items: pickItems(['system-global', 'model-catalog', 'system-model-usage', 'runtime-queues', 'platform-api-keys', 'system-audit-log']),
     },
     {
       key: 'platform',
@@ -519,7 +525,7 @@ const handleClose = () => {
   // Only go back when Vue Router knows the previous route is inside the app.
   if (route.path === '/platform/settings') {
     const sec = route.query.section
-    if (sec === 'model-catalog' || sec === 'system-global' || sec === 'runtime-queues' || sec === 'platform-api-keys' || sec === 'system-audit-log') {
+    if (sec === 'model-catalog' || sec === 'system-model-usage' || sec === 'system-global' || sec === 'runtime-queues' || sec === 'platform-api-keys' || sec === 'system-audit-log') {
       router.push('/platform/knowledge-bases')
     } else {
       const back = router.options.history.state.back

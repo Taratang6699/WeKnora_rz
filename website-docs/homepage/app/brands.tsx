@@ -6,11 +6,12 @@ type Integration = { name: string; logo: string } | { name: string; icon: string
 
 export const dataSources: Integration[] = [
   { name: "PDF / Office", icon: "file" },
+  { name: "企业微信微盘", logo: "wecom.svg" },
   { name: "飞书", logo: "feishu.ico" },
   { name: "Confluence", logo: "confluence.svg" },
   { name: "钉钉文档", logo: "dingtalk.svg" },
   { name: "GitLab", logo: "gitlab.png" },
-  { name: "腾讯 IMA", logo: "ima.png" },
+  { name: "融智 IMA", logo: "ima.png" },
   { name: "Notion", logo: "notion.ico" },
   { name: "语雀", logo: "yuque.ico" },
   { name: "RSS", logo: "rss.svg" },

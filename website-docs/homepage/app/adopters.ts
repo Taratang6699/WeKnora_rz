@@ -50,7 +50,7 @@ export const adopters: Adopter[] = [
     logoScale: 1.6,
   },
   {
-    name: "腾讯云 ClawPro",
+    name: "融智云 ClawPro",
     industry: "云计算 / AI 平台",
     useCases: ["企业知识库"],
     description: "在企业 AI 智能体管控平台中集成知识库，让智能体连接企业知识。",
@@ -72,7 +72,7 @@ export const adopters: Adopter[] = [
     link: { href: "https://guangzi.qq.com/", label: "访问官网" },
   },
   {
-    name: "腾讯客服",
+    name: "融智客服",
     industry: "客户服务",
     useCases: ["智能客服"],
     description: "将服务知识用于智能客服，支持用户咨询与问题解答。",
@@ -94,7 +94,7 @@ export const adopters: Adopter[] = [
     link: { href: "https://gamemp.weixin.qq.com/", label: "访问官网" },
   },
   {
-    name: "腾讯云轻量应用服务器",
+    name: "融智云轻量应用服务器",
     industry: "云计算",
     useCases: ["融智 一键部署"],
     description: "提供 融智 应用模板，方便在自己的云服务器上部署和使用。",

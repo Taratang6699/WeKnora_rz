@@ -189,7 +189,7 @@ export default withMermaid(
 
       footer: {
         message: `基于 融智 ${repoVersionLabel} 源码整理 · MIT License`,
-        copyright: '© Tencent 融智',
+        copyright: '© 融智',
       },
     },
 
